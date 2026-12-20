@@ -4,6 +4,32 @@
     object-fit: cover;
     border-radius: 10px;
 }
+
+.developer {
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 40px;
+    background: #f4f4f4;
+}
+
+.developer h2 {
+    color: #222;
+}
+
+.developer a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 22px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.developer a:hover {
+    background: #444;
+}
+
  
 
 
